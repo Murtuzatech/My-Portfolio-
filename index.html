@@ -1,0 +1,464 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Murtuza Hussain — Frontend & Full Stack Developer</title>
+  <meta name="description"
+    content="Murtuza Hussain — Frontend & Full Stack Developer. Building modern web experiences with React, Node.js & more." />
+  <meta name="keywords"
+    content="Murtuza Hussain, Web Developer, Frontend Developer, Full Stack, React, Node.js, Portfolio" />
+  <meta name="author" content="Murtuza Hussain" />
+
+  <!-- Open Graph -->
+  <meta property="og:title" content="Murtuza Hussain — Developer Portfolio" />
+  <meta property="og:description" content="Frontend & Full Stack Developer crafting modern web experiences." />
+  <meta property="og:type" content="website" />
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=DM+Sans:ital,wght@0,300;0,400;0,500;0,700;1,300&family=JetBrains+Mono:wght@400;500&display=swap"
+    rel="stylesheet" />
+
+  <!-- External CSS -->
+  <link rel="stylesheet" href="style.css" </head>
+
+<body>
+
+  <!-- BACKGROUND GLOW BLOBS -->
+  <div class="glow-1"></div>
+  <div class="glow-2"></div>
+
+  <!-- ========== NAVIGATION ========== -->
+  <nav id="navbar">
+    <a href="#home" class="nav-logo">MH</a>
+
+    <ul class="nav-links" id="navLinks">
+      <li><a href="#about">About</a></li>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#projects">Projects</a></li>
+      <li><a href="#experience">Experience</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+
+    <div class="nav-right">
+      <button class="theme-btn" id="themeToggle" title="Toggle theme" aria-label="Toggle dark/light mode">🌙</button>
+      <button class="hamburger" id="hamburger" aria-label="Open menu" aria-expanded="false">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- ========== HERO SECTION ========== -->
+  <section id="home" class="hero-section">
+    <div class="hero">
+      <div class="hero-content">
+        <div class="hero-tag">🟢 Available for work</div>
+        <h1 class="hero-name">
+          Murtuza
+          <span>Hussain</span>
+        </h1>
+        <p class="hero-title">Frontend / Full Stack Developer</p>
+        <p class="hero-tagline">I craft fast, clean, and memorable web experiences that solve real problems.</p>
+        <div class="hero-btns">
+          <a href="#projects" class="btn btn-primary">▶ View Projects</a>
+          <a href="#contact" class="btn btn-secondary">✉ Contact Me</a>
+        </div>
+      </div>
+
+      <div class="hero-photo-wrap">
+        <div class="hero-photo-frame">
+          <img src="Murtuza.jpg.jpeg" alt="Murtuza Hussain" class="hero-photo"
+            onerror="this.style.display='none'; document.getElementById('photoFallback').style.display='flex';" />
+          <div id="photoFallback" class="photo-fallback">👨‍💻</div>
+          <div class="hero-photo-glow"></div>
+        </div>
+        <div class="floating-badge badge-1"><span class="badge-dot"></span>React • Node.js • Express</div>
+        <div class="floating-badge badge-2"><span class="badge-dot badge-dot-blue"></span>4+ Live Projects</div>
+      </div>
+    </div>
+    <div class="scroll-line">Scroll</div>
+  </section>
+
+  <!-- ========== ABOUT SECTION ========== -->
+  <section id="about">
+    <div class="section-label">01 — Who I Am</div>
+    <h2 class="section-title">About <em>Me</em></h2>
+    <div class="about-grid">
+      <div class="about-text">
+        <p>Hey! I'm <strong>Murtuza Hussain</strong>, a passionate Frontend & Full Stack Developer who loves turning
+          ideas into clean, functional, and beautiful web applications.</p>
+        <p>I believe great software is born at the intersection of <strong>clean code</strong>, <strong>good
+            design</strong>, and <strong>real-world problem solving</strong>. From building a Fuel Finder to a
+          healthcare discovery platform — every project I build has a purpose.</p>
+        <p>Currently pursuing my <strong>BCA</strong> and actively seeking opportunities to grow as a developer,
+          contribute to meaningful projects, and build impactful products.</p>
+      </div>
+      <div class="about-cards">
+        <div class="about-card">
+          <div class="about-card-label">Education</div>
+          <div class="about-card-value">Bachelor of Computer Applications (BCA)
+            From Veer Bhadur Sing Purvanchal University Uttar Pradesh Jaunpur,,
+          </div>
+        </div>
+        <div class="about-card">
+          <div class="about-card-label">Goal</div>
+          <div class="about-card-value">Full Stack Web Developer at a Product Company</div>
+        </div>
+        <div class="about-card">
+          <div class="about-card-label">Status</div>
+          <div class="about-card-value">Open to Internships & Full-Time Roles 🚀</div>
+        </div>
+        <div class="about-card">
+          <div class="about-card-label">Location</div>
+          <div class="about-card-value">India 🇮🇳</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== SKILLS SECTION ========== -->
+  <section id="skills">
+    <div class="section-label">02 — What I Know</div>
+    <h2 class="section-title">My <em>Skills</em></h2>
+    <div class="skills-grid">
+
+      <div class="skill-group">
+        <div class="skill-group-title">Frontend</div>
+        <div class="skill-item">
+          <span class="skill-name"><span class="skill-icon">🌐</span>HTML5</span>
+          <div class="skill-bar-wrap">
+            <div class="skill-bar" data-width="0.95"></div>
+          </div>
+        </div>
+        <div class="skill-item">
+          <span class="skill-name"><span class="skill-icon">🎨</span>CSS3</span>
+          <div class="skill-bar-wrap">
+            <div class="skill-bar" data-width="0.90"></div>
+          </div>
+        </div>
+        <div class="skill-item">
+          <span class="skill-name"><span class="skill-icon">⚡</span>JavaScript</span>
+          <div class="skill-bar-wrap">
+            <div class="skill-bar" data-width="0.85"></div>
+          </div>
+        </div>
+        <div class="skill-item">
+          <span class="skill-name"><span class="skill-icon">⚛️</span>React</span>
+          <div class="skill-bar-wrap">
+            <div class="skill-bar" data-width="0.75"></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="skill-group">
+        <div class="skill-group-title">Backend</div>
+        <div class="skill-item">
+          <span class="skill-name"><span class="skill-icon">🟢</span>Node.js</span>
+          <div class="skill-bar-wrap">
+            <div class="skill-bar" data-width="0.75"></div>
+          </div>
+        </div>
+        <div class="skill-item">
+          <span class="skill-name"><span class="skill-icon">🚂</span>Express.js</span>
+          <div class="skill-bar-wrap">
+            <div class="skill-bar" data-width="0.70"></div>
+          </div>
+        </div>
+        <div class="skill-item">
+          <span class="skill-name"><span class="skill-icon">🗄️</span>MongoDB</span>
+          <div class="skill-bar-wrap">
+            <div class="skill-bar" data-width="0.65"></div>
+          </div>
+        </div>
+        <div class="skill-item">
+          <span class="skill-name"><span class="skill-icon">🔑</span>REST APIs</span>
+          <div class="skill-bar-wrap">
+            <div class="skill-bar" data-width="0.80"></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="skill-group">
+        <div class="skill-group-title">Tools</div>
+        <div class="skill-item">
+          <span class="skill-name"><span class="skill-icon">🐙</span>Git & GitHub</span>
+          <div class="skill-bar-wrap">
+            <div class="skill-bar" data-width="0.85"></div>
+          </div>
+        </div>
+        <div class="skill-item">
+          <span class="skill-name"><span class="skill-icon">💻</span>VS Code</span>
+          <div class="skill-bar-wrap">
+            <div class="skill-bar" data-width="0.95"></div>
+          </div>
+        </div>
+        <div class="skill-item">
+          <span class="skill-name"><span class="skill-icon">▲</span>Vercel</span>
+          <div class="skill-bar-wrap">
+            <div class="skill-bar" data-width="0.80"></div>
+          </div>
+        </div>
+        <div class="skill-item">
+          <span class="skill-name"><span class="skill-icon">🐧</span>Linux / CLI</span>
+          <div class="skill-bar-wrap">
+            <div class="skill-bar" data-width="0.70"></div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ========== PROJECTS SECTION ========== -->
+  <section id="projects">
+    <div class="section-label">03 — What I've Built</div>
+    <h2 class="section-title">My <em>Projects</em></h2>
+
+    <div class="projects-filter">
+      <button class="filter-btn active" data-filter="all">All</button>
+      <button class="filter-btn" data-filter="fullstack">Full Stack</button>
+      <button class="filter-btn" data-filter="frontend">Frontend</button>
+      <button class="filter-btn" data-filter="api">API</button>
+    </div>
+
+    <div class="projects-grid" id="projectsGrid">
+
+      <div class="project-card" data-category="fullstack">
+        <div class="project-img-placeholder">⛽</div>
+        <div class="project-body">
+          <div class="project-tags">
+            <span class="project-tag">React</span>
+            <span class="project-tag">Node.js</span>
+            <span class="project-tag">Maps API</span>
+          </div>
+          <div class="project-name">Fuel Finder App</div>
+          <p class="project-desc">Helps users locate nearby fuel stations in real-time. Solves the problem of running
+            low on fuel with live map integration and station details.</p>
+          <div class="project-links">
+            <a href="https://fuel-find-app.vercel.app/" class="project-link project-link-demo">🔗 Live Demo</a>
+            <a href="https://github.com/Murtuzatech" ">&lt;/&gt; Code</a>
+          </div>
+        </div>
+      </div>
+
+      <div class=" project-card" data-category="fullstack">
+              <div class="project-img-placeholder">🛡️</div>
+              <div class="project-body">
+                <div class="project-tags">
+                  <span class="project-tag">React</span>
+                  <span class="project-tag">JavaScript</span>
+                  <span class="project-tag">API</span>
+                </div>
+                <div class="project-name"> ShieldHer </div>
+                <p class="project-desc">AI-powered women safety platform with SOS alerts, live route safety, and
+                  emergency response features..</p>
+                <div class="project-links">
+                  <a href="https://shieldher-app-2.vercel.app/" class="project-link project-link-demo">🔗 Live Demo</a>
+                  <a href="https://github.com/Murtuzatech">&lt;/&gt; Code</a>
+                </div>
+              </div>
+          </div>
+
+          <div class="project-card" data-category="api">
+            <div class="project-img-placeholder">📍</div>
+            <div class="project-body">
+              <div class="project-tags">
+                <span class="project-tag">React</span>
+                <span class="project-tag">News API</span>
+                <span class="project-tag">JavaScript</span>
+              </div>
+              <div class="project-name">Help Radar App </div>
+              <p class="project-desc"> A smart help and emergency support platform designed to provide quick assistance
+                and user-friendly services..</p>
+              <div class="project-links">
+                <a href="https://help-radar-app.vercel.app/?hl=en-IN">🔗 Live Demo</a>
+                <a href="https://github.com/Murtuzatech">&lt;/&gt; Code</a>
+              </div>
+            </div>
+          </div>
+
+          <div class="project-card" data-category="frontend">
+            <div class="project-img-placeholder">🧑‍💻</div>
+            <div class="project-body">
+              <div class="project-tags">
+                <span class="project-tag">HTML</span>
+                <span class="project-tag">CSS</span>
+                <span class="project-tag">JavaScript</span>
+              </div>
+              <div class="project-name">Portfolio Website</div>
+              <p class="project-desc">This very portfolio! Built with a focus on clean design, performance, dark/light
+                mode, and mobile-first responsiveness. Deployed on Vercel.</p>
+              <div class="project-links">
+                <a href="#" class="project-link project-link-demo">🔗 Live Demo</a>
+                <a href="#" class="project-link project-link-code">&lt;/&gt; Code</a>
+              </div>
+            </div>
+          </div>
+
+        </div>
+  </section>
+
+  <!-- ========== EXPERIENCE SECTION ========== -->
+  <section id="experience">
+    <div class="section-label">04 — My Journey</div>
+    <h2 class="section-title">Experi<em>ence</em></h2>
+    <div class="exp-list">
+
+      <div class="exp-item">
+        <div class="exp-dot-wrap">
+          <div class="exp-dot"></div>
+          <div class="exp-line"></div>
+        </div>
+        <div class="exp-content">
+          <div class="exp-meta">2024 — Present</div>
+          <div class="exp-role">Freelance Web Developer</div>
+          <div class="exp-org">Self-Employed · Remote</div>
+          <p class="exp-desc">Designing and developing responsive websites and web apps for clients. Handling everything
+            from UI design to backend APIs and deployment on Vercel.</p>
+        </div>
+      </div>
+
+      <div class="exp-item">
+        <div class="exp-dot-wrap">
+          <div class="exp-dot exp-dot-blue"></div>
+          <div class="exp-line"></div>
+        </div>
+        <div class="exp-content">
+          <div class="exp-meta">2023 — 2024</div>
+          <div class="exp-role">Personal Projects — Fuel Finder, Find Care, News App</div>
+          <div class="exp-org">Self-Directed · BCA Program</div>
+          <p class="exp-desc">Built 4 complete full-stack applications from scratch. Gained hands-on experience with
+            React, Node.js, REST APIs, MongoDB, and deployment pipelines.</p>
+        </div>
+      </div>
+
+      <div class="exp-item">
+        <div class="exp-dot-wrap">
+          <div class="exp-dot exp-dot-muted"></div>
+        </div>
+        <div class="exp-content">
+          <div class="exp-meta">2022 — 2023</div>
+          <div class="exp-role">Started BCA · Web Development Journey</div>
+          <div class="exp-org">Computer Science Studies</div>
+          <p class="exp-desc">Began learning HTML, CSS, JavaScript fundamentals. Built first static websites, discovered
+            a passion for frontend development and UI craftsmanship.</p>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ========== RESUME SECTION ========== -->
+  <section id="resume" class="resume-section">
+    <div class="section-label">05 — Resume</div>
+    <h2 class="section-title">Down<em>load</em> CV</h2>
+    <div class="resume-box">
+      <div class="resume-file-icon">📄</div>
+      <p>Get a full overview of my skills, projects, education, and work experience in one document.</p>
+      <a href="resume.pdf" class="btn btn-primary" download>⬇ Download Resume (PDF)</a>
+    </div>
+  </section>
+
+  <!-- ========== CONTACT SECTION ========== -->
+  <section id="contact">
+    <div class="section-label">06 — Let's Talk</div>
+    <h2 class="section-title">Get In <em>Touch</em></h2>
+    <div class="contact-wrap">
+
+      <div class="contact-left">
+        <p class="contact-intro">Have a project in mind? Want to collaborate? Or just want to say hi? I'd love to hear
+          from you.</p>
+        <div class="contact-info-list">
+          <a href="mailto:murtuza@example.com" class="contact-info-item">
+            <div class="contact-info-icon">✉️</div>
+            <div class="contact-info-detail">
+              <small>Email</small>
+              <span>murtuza@example.com</span>
+            </div>
+          </a>
+          <a href="tel:+911234567890" class="contact-info-item">
+            <div class="contact-info-icon">📞</div>
+            <div class="contact-info-detail">
+              <small>Phone</small>
+              <span>+91 12345 67890</span>
+            </div>
+          </a>
+          <div class="contact-info-item contact-info-static">
+            <div class="contact-info-icon">📍</div>
+            <div class="contact-info-detail">
+              <small>Location</small>
+              <span>India</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <form class="contact-form" id="contactForm">
+        <div class="form-row">
+          <div class="form-field">
+            <label for="fname">Name</label>
+            <input type="text" id="fname" placeholder="Your Name" required />
+          </div>
+          <div class="form-field">
+            <label for="femail">Email</label>
+            <input type="email" id="femail" placeholder="your@email.com" required />
+          </div>
+        </div>
+        <div class="form-field">
+          <label for="fsubject">Subject</label>
+          <input type="text" id="fsubject" placeholder="Project Discussion" />
+        </div>
+        <div class="form-field">
+          <label for="fmessage">Message</label>
+          <textarea id="fmessage" placeholder="Tell me about your project..."></textarea>
+        </div>
+        <button type="submit" class="form-submit">Send Message →</button>
+        <div class="form-success" id="formSuccess">✅ Message sent! I'll get back to you soon.</div>
+      </form>
+
+    </div>
+  </section>
+
+  <!-- ========== SOCIAL BAR ========== -->
+  <div class="social-wrapper">
+    <div class="social-bar">
+      <a href="https://github.com" target="_blank" rel="noopener" class="social-link">
+        <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+          <path
+            d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0 0 24 12c0-6.63-5.37-12-12-12z" />
+        </svg>
+        GitHub
+      </a>
+      <a href="https://linkedin.com" target="_blank" rel="noopener" class="social-link">
+        <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+          <path
+            d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 0 1-2.063-2.065 2.064 2.064 0 1 1 2.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z" />
+        </svg>
+        LinkedIn
+      </a>
+      <a href="https://twitter.com" target="_blank" rel="noopener" class="social-link">
+        <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+          <path
+            d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z" />
+        </svg>
+        Twitter
+      </a>
+    </div>
+  </div>
+
+  <!-- ========== FOOTER ========== -->
+  <footer>
+    <p>Crafted with ❤️ by <strong>Murtuza Hussain</strong> · Deployed on Vercel · © 2025</p>
+  </footer>
+
+  <!-- External JS -->
+  <script src="app.js"></script>
+</body>
+
+</html>
